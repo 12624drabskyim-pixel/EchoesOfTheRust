@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3986152320417355303}
   - component: {fileID: 6861909617047518442}
   - component: {fileID: 7988485127322934644}
+  - component: {fileID: 5097062120464994382}
   m_Layer: 0
   m_Name: EnergySell
   m_TagString: Untagged
@@ -128,3 +129,15 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
+--- !u!114 &5097062120464994382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7492282281766309113}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ca09ca1b04e6d54ea14acf97fe3fcae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnergyCell
